@@ -1,20 +1,13 @@
-import { ref, computed } from 'vue'
-import { defineStore } from 'pinia'
+// store/errors.js
+import { defineStore } from "pinia";
 
-export const useErrorsStore = defineStore('errors', () => {
-    const errors = ref([])
-
-    const errorsResult = computed(() => errors)
-
-    const setErrors = (item) => {
-        errors.value = item
-    }
-
-     const resetErrors = () => {
-        errors.value = []
-    }
-
-    return { setErrors, errorsResult, resetErrors }
-})
-
-
+export const useErrorsStore = defineStore("errors", {
+    state: () => ({
+        errors: {},
+    }),
+    actions: {
+        clearError(fieldName) {
+            delete this.errors[fieldName];
+        },
+    },
+});

@@ -1,0 +1,16 @@
+<svg width="21" height="18" viewBox="0 0 21 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-6.41504" y="-10.8789" width="42.415" height="43.543"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(7.5px);clip-path:url(#bgblur_0_38_20926_clip_path);height:100%;width:100%"></div></foreignObject><path data-figma-bg-blur-radius="15" d="M15.4064 6.99005C16.0074 6.59729 17.0496 5.748 17.0496 4.57254V4.12109H12.5351V4.57254C12.5351 5.748 13.5774 6.59729 14.1784 6.99005C11.1515 7.45505 8.58496 11.2484 8.58496 14.2787C8.58496 16.146 10.1035 17.6646 11.9708 17.6646H17.6139C19.4813 17.6646 20.9998 16.146 20.9998 14.2787C20.9998 11.2484 18.4333 7.45505 15.4064 6.99005Z" fill="#F5A623"/>
+<foreignObject x="-14.5" y="-12.1582" width="43.0996" height="42.3008"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(7.5px);clip-path:url(#bgblur_1_38_20926_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="15" x="1" y="3.3418" width="12.0997" height="11.3008" rx="5.65039" fill="white" fill-opacity="0.15" stroke="url(#paint0_linear_38_20926)"/>
+<line x1="0.5" y1="-0.5" x2="6.95577" y2="-0.5" transform="matrix(1 0 0.0486705 0.998815 3.25684 7.36133)" stroke="white" stroke-linecap="round"/>
+<line x1="0.5" y1="-0.5" x2="5.00374" y2="-0.5" transform="matrix(1 0 0.0486705 0.998815 4.02441 9.52148)" stroke="white" stroke-linecap="round"/>
+<path d="M3.23145 3.84375L3.23145 2.33698" stroke="#EDB032" stroke-width="3" stroke-linecap="round"/>
+<path d="M10.8164 3.84375L10.8164 2.33698" stroke="#EDB032" stroke-width="3" stroke-linecap="round"/>
+<defs>
+<clipPath id="bgblur_0_38_20926_clip_path" transform="translate(6.41504 10.8789)"><path d="M15.4064 6.99005C16.0074 6.59729 17.0496 5.748 17.0496 4.57254V4.12109H12.5351V4.57254C12.5351 5.748 13.5774 6.59729 14.1784 6.99005C11.1515 7.45505 8.58496 11.2484 8.58496 14.2787C8.58496 16.146 10.1035 17.6646 11.9708 17.6646H17.6139C19.4813 17.6646 20.9998 16.146 20.9998 14.2787C20.9998 11.2484 18.4333 7.45505 15.4064 6.99005Z"/>
+</clipPath><clipPath id="bgblur_1_38_20926_clip_path" transform="translate(14.5 12.1582)"><rect x="1" y="3.3418" width="12.0997" height="11.3008" rx="5.65039"/>
+</clipPath><linearGradient id="paint0_linear_38_20926" x1="8.87187" y1="12.4552" x2="-295.828" y2="12.4402" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F5F5F5"/>
+<stop offset="1" stop-color="#8F8F8F" stop-opacity="0.65"/>
+</linearGradient>
+</defs>
+</svg>

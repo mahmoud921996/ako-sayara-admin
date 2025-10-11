@@ -21,9 +21,11 @@
 }
 
 body {
-  background-color: #eee6fe;
+  background-color: rgba(227, 235, 249, 0.44);
 }
-
+.min-h-screen{
+  min-height: 100vh;
+}
 
 
 body {
@@ -50,3 +52,5 @@ body {
   }
 
 }
+
+

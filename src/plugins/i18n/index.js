@@ -1,7 +1,7 @@
 import { createI18n } from 'vue-i18n'
 import en from './en.json'
 import ar from './ar.json'
-
+import ku from './ku.json'
 let lang = 'en'
 
 if (typeof localStorage.lang != 'undefined') {
@@ -12,15 +12,16 @@ if (typeof localStorage.lang != 'undefined') {
 
 
 const i18n = createI18n({
-  legacy:false,
+  legacy: false,
   locale: lang,
   messages: {
     en: en,
     ar: ar,
+    ku: ku
   },
 })
 
 document.documentElement.lang = lang
-document.documentElement.dir = lang=='ar' ? 'rtl': 'ltr'
+document.documentElement.dir = lang == 'ar' ? 'rtl' : 'ltr'
 
 export default i18n
